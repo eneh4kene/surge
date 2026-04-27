@@ -1,0 +1,67 @@
+name: SURGE
+options:
+  bundleIdPrefix: com.ai4e1
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.4"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+packages:
+  Supabase:
+    url: https://github.com/supabase/supabase-swift
+    from: 2.5.0
+  PostHog:
+    url: https://github.com/PostHog/posthog-ios
+    from: 3.6.0
+  RevenueCat:
+    url: https://github.com/RevenueCat/purchases-ios
+    from: 5.0.0
+  Sentry:
+    url: https://github.com/getsentry/sentry-cocoa
+    from: 8.40.0
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+
+configs:
+  Debug: debug
+  Release: release
+
+targets:
+  SURGE:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - SURGE
+    settings:
+      base:
+        PRODUCT_NAME: SURGE
+        PRODUCT_BUNDLE_IDENTIFIER: com.ai4e1.surge
+        SWIFT_VERSION: "5.10"
+        DEVELOPMENT_TEAM: ""
+        INFOPLIST_FILE: SURGE/App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SURGE/App/SURGE.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+      Debug:
+        SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+      Release:
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+    entitlements:
+      path: SURGE/App/SURGE.entitlements
+      properties:
+        com.apple.developer.carplay-audio: true
+        com.apple.security.app-sandbox: false
+    dependencies:
+      - package: Supabase
+        product: Supabase
+      - package: PostHog
+        product: PostHog
+      - package: RevenueCat
+        product: RevenueCat
+      - package: Sentry
+        product: Sentry

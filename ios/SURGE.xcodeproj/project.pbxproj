@@ -1,0 +1,505 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08A5E469BDBCEC71851FC343 /* DriveCharacterEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 409B6B1F41CED08C5F60DB39 /* DriveCharacterEngine.swift */; };
+		0BDAEB61FEC451C8E271D15B /* SpeculativeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1EE3B3B960857D3B4BE5595 /* SpeculativeGenerator.swift */; };
+		11FDE459042852F32925857E /* KalmanFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D2D989657950251CD16955A /* KalmanFilter.swift */; };
+		1517984DA62CAE2C0DC40750 /* HypemanToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44493C191F8999C763B4D61D /* HypemanToggle.swift */; };
+		1A1DE5D4406759B7DBC294AC /* SessionCapabilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = C532B29AB89091887A8FEEBE /* SessionCapabilities.swift */; };
+		200CDB90F64E430A864948C8 /* SessionContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A7DEFE6EFA6B9DF019C924 /* SessionContext.swift */; };
+		2D6D2F58BA8974525F941E18 /* SessionMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 022F44CE1B04760FE6DBFD6D /* SessionMachine.swift */; };
+		34598B8B8B506842B0BF75FB /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 8D542A42AEB7B54F37E115D0 /* Supabase */; };
+		4233AF8396430D03618F5181 /* CrossfadeScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E6D7029556601939AEE10D /* CrossfadeScheduler.swift */; };
+		429468882541889B2CDADAA2 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EA929DE3A45B3BAD3B58BF /* Config.swift */; };
+		473C6F9F8600DDF5479A81DD /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 9CD3D584FE3F34358C6A73E0 /* RevenueCat */; };
+		4BE486776E25E7C7C08AC335 /* SurgeCarPlayDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 594104112BCDF02FFB344A3F /* SurgeCarPlayDelegate.swift */; };
+		57D3405FE7977B77C11CDE70 /* PersonaPrompts.swift in Sources */ = {isa = PBXBuildFile; fileRef = D80B2CEA16F089C724432DE7 /* PersonaPrompts.swift */; };
+		603DAFC595911782E045BAE9 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F58A3F860F9C14145263011 /* HomeView.swift */; };
+		65DDFC4601F8732463284559 /* Types.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CA9F81062CE98B3986E04F1 /* Types.swift */; };
+		6A460D2C137DE41F2BECFADD /* HypemanEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 928985F46550F656671F385B /* HypemanEngine.swift */; };
+		6AF5F47B308FF0E6945FD30B /* SurgeAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35FABF8B1D00B8EC24CF22D /* SurgeAudioEngine.swift */; };
+		80436B7C8F7146B33C05BE30 /* Sentry in Frameworks */ = {isa = PBXBuildFile; productRef = 18EF39C4D9B100C73D71C0AC /* Sentry */; };
+		859BC8B59E1FEA32F809D916 /* BpmEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D49CE72117156FD22CCA27F /* BpmEngine.swift */; };
+		88989121B6E19CAE6623F45C /* OnboardingFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEC18BE44C56FF5AB77F045F /* OnboardingFlow.swift */; };
+		A587145B12B8C73C021BE529 /* PostHog in Frameworks */ = {isa = PBXBuildFile; productRef = EDB72902D61B824E63699022 /* PostHog */; };
+		A8E964D4A4CF4D7A22468D31 /* PostHogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A18BBE77875007E18109893 /* PostHogService.swift */; };
+		BBBC235BF03282F0C4D27DBB /* SupabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B6943CFC029EFA7DA03D5E0 /* SupabaseService.swift */; };
+		CA573A214AD20757E875EA58 /* ActiveSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6769B6A012EDB8FDA69DD8E /* ActiveSessionView.swift */; };
+		CABC3AB5F1840CEE0DBCF470 /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177AF57C334D7C8D31D08F48 /* Track.swift */; };
+		D717BBE705CB16E8FC36259E /* JamendoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADCDF1123196AFB203E1E2F0 /* JamendoService.swift */; };
+		E129B1979B85D247FE071CFF /* SpeedInputModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 481912F2A288E61268B17358 /* SpeedInputModule.swift */; };
+		E5583A915B1B1940E7EB19C1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B430455856A25028E0A4956 /* AppDelegate.swift */; };
+		F68402CB1FC2682146AABA7D /* SURGEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6279BEAE688FADBBA1E4334A /* SURGEApp.swift */; };
+		FECFA6486F5075D27ABB1A32 /* TrackQueueManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4627D544F386DE501582DE7 /* TrackQueueManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		022F44CE1B04760FE6DBFD6D /* SessionMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionMachine.swift; sourceTree = "<group>"; };
+		177AF57C334D7C8D31D08F48 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		1F58A3F860F9C14145263011 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		20EA929DE3A45B3BAD3B58BF /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		2B430455856A25028E0A4956 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		409B6B1F41CED08C5F60DB39 /* DriveCharacterEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveCharacterEngine.swift; sourceTree = "<group>"; };
+		44493C191F8999C763B4D61D /* HypemanToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HypemanToggle.swift; sourceTree = "<group>"; };
+		481912F2A288E61268B17358 /* SpeedInputModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedInputModule.swift; sourceTree = "<group>"; };
+		55FD0E0473262AE2FC0F9DCF /* SURGE.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SURGE.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		594104112BCDF02FFB344A3F /* SurgeCarPlayDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurgeCarPlayDelegate.swift; sourceTree = "<group>"; };
+		5A18BBE77875007E18109893 /* PostHogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostHogService.swift; sourceTree = "<group>"; };
+		6279BEAE688FADBBA1E4334A /* SURGEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SURGEApp.swift; sourceTree = "<group>"; };
+		6D49CE72117156FD22CCA27F /* BpmEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BpmEngine.swift; sourceTree = "<group>"; };
+		7B6943CFC029EFA7DA03D5E0 /* SupabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseService.swift; sourceTree = "<group>"; };
+		7CA9F81062CE98B3986E04F1 /* Types.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Types.swift; sourceTree = "<group>"; };
+		7D2D989657950251CD16955A /* KalmanFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KalmanFilter.swift; sourceTree = "<group>"; };
+		928985F46550F656671F385B /* HypemanEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HypemanEngine.swift; sourceTree = "<group>"; };
+		A2A7DEFE6EFA6B9DF019C924 /* SessionContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionContext.swift; sourceTree = "<group>"; };
+		ADCDF1123196AFB203E1E2F0 /* JamendoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JamendoService.swift; sourceTree = "<group>"; };
+		BEC18BE44C56FF5AB77F045F /* OnboardingFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlow.swift; sourceTree = "<group>"; };
+		C35FABF8B1D00B8EC24CF22D /* SurgeAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurgeAudioEngine.swift; sourceTree = "<group>"; };
+		C4E6D7029556601939AEE10D /* CrossfadeScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrossfadeScheduler.swift; sourceTree = "<group>"; };
+		C532B29AB89091887A8FEEBE /* SessionCapabilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCapabilities.swift; sourceTree = "<group>"; };
+		C6769B6A012EDB8FDA69DD8E /* ActiveSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveSessionView.swift; sourceTree = "<group>"; };
+		D1EE3B3B960857D3B4BE5595 /* SpeculativeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeculativeGenerator.swift; sourceTree = "<group>"; };
+		D267B3C173741444E48790F4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D80B2CEA16F089C724432DE7 /* PersonaPrompts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonaPrompts.swift; sourceTree = "<group>"; };
+		EF0993CB6DFF1A188B1AB07C /* SURGE.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SURGE.entitlements; sourceTree = "<group>"; };
+		F4627D544F386DE501582DE7 /* TrackQueueManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackQueueManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3C4B4CB8639C903143196C58 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34598B8B8B506842B0BF75FB /* Supabase in Frameworks */,
+				A587145B12B8C73C021BE529 /* PostHog in Frameworks */,
+				473C6F9F8600DDF5479A81DD /* RevenueCat in Frameworks */,
+				80436B7C8F7146B33C05BE30 /* Sentry in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0302083AE41C15733DABDE1D /* Tracks */ = {
+			isa = PBXGroup;
+			children = (
+				177AF57C334D7C8D31D08F48 /* Track.swift */,
+				F4627D544F386DE501582DE7 /* TrackQueueManager.swift */,
+			);
+			path = Tracks;
+			sourceTree = "<group>";
+		};
+		054A3CDCCE58CC399C6B6792 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				44493C191F8999C763B4D61D /* HypemanToggle.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		2938E42FE53303DD3285482F /* Hypeman */ = {
+			isa = PBXGroup;
+			children = (
+				928985F46550F656671F385B /* HypemanEngine.swift */,
+				D80B2CEA16F089C724432DE7 /* PersonaPrompts.swift */,
+				D1EE3B3B960857D3B4BE5595 /* SpeculativeGenerator.swift */,
+			);
+			path = Hypeman;
+			sourceTree = "<group>";
+		};
+		2A04E3B972FF0A482F9DA376 /* SURGE */ = {
+			isa = PBXGroup;
+			children = (
+				B94B41470AA4E19EBA475BCB /* App */,
+				4191DBDC311F36E241A1BF7D /* Sources */,
+				32928C23ECA988866DF08DCD /* UI */,
+			);
+			path = SURGE;
+			sourceTree = "<group>";
+		};
+		32928C23ECA988866DF08DCD /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				054A3CDCCE58CC399C6B6792 /* Components */,
+				515FD73EAF004CA755F9BB30 /* Home */,
+				A9EDA67CB1F41E87B0A9100C /* Onboarding */,
+				AC4F9E6C7F592525542A12AD /* Session */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		3E063061DD21D30943365AD9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				55FD0E0473262AE2FC0F9DCF /* SURGE.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4191DBDC311F36E241A1BF7D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				9A480F2F397B248C454AEE3F /* Audio */,
+				E90151FA5F0DBE17BAA1A852 /* BPM */,
+				7FDFD89BB7E4C231E8824299 /* CarPlay */,
+				C4DAD57ADDE0D1D756617C88 /* Core */,
+				D315FF405864ED5E89E43CD6 /* Drive */,
+				DE682B157910B8C3C3D07354 /* GPS */,
+				2938E42FE53303DD3285482F /* Hypeman */,
+				940C0101899E64228F664342 /* Services */,
+				7804238541D825B55DFB99B6 /* Session */,
+				0302083AE41C15733DABDE1D /* Tracks */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		515FD73EAF004CA755F9BB30 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				1F58A3F860F9C14145263011 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		74D6405BB2BF9DC8C6D50919 = {
+			isa = PBXGroup;
+			children = (
+				2A04E3B972FF0A482F9DA376 /* SURGE */,
+				3E063061DD21D30943365AD9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7804238541D825B55DFB99B6 /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				C532B29AB89091887A8FEEBE /* SessionCapabilities.swift */,
+				A2A7DEFE6EFA6B9DF019C924 /* SessionContext.swift */,
+				022F44CE1B04760FE6DBFD6D /* SessionMachine.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		7FDFD89BB7E4C231E8824299 /* CarPlay */ = {
+			isa = PBXGroup;
+			children = (
+				594104112BCDF02FFB344A3F /* SurgeCarPlayDelegate.swift */,
+			);
+			path = CarPlay;
+			sourceTree = "<group>";
+		};
+		940C0101899E64228F664342 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				ADCDF1123196AFB203E1E2F0 /* JamendoService.swift */,
+				5A18BBE77875007E18109893 /* PostHogService.swift */,
+				7B6943CFC029EFA7DA03D5E0 /* SupabaseService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9A480F2F397B248C454AEE3F /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				C4E6D7029556601939AEE10D /* CrossfadeScheduler.swift */,
+				C35FABF8B1D00B8EC24CF22D /* SurgeAudioEngine.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		A9EDA67CB1F41E87B0A9100C /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				BEC18BE44C56FF5AB77F045F /* OnboardingFlow.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		AC4F9E6C7F592525542A12AD /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				C6769B6A012EDB8FDA69DD8E /* ActiveSessionView.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		B94B41470AA4E19EBA475BCB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2B430455856A25028E0A4956 /* AppDelegate.swift */,
+				D267B3C173741444E48790F4 /* Info.plist */,
+				EF0993CB6DFF1A188B1AB07C /* SURGE.entitlements */,
+				6279BEAE688FADBBA1E4334A /* SURGEApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C4DAD57ADDE0D1D756617C88 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				20EA929DE3A45B3BAD3B58BF /* Config.swift */,
+				7CA9F81062CE98B3986E04F1 /* Types.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D315FF405864ED5E89E43CD6 /* Drive */ = {
+			isa = PBXGroup;
+			children = (
+				409B6B1F41CED08C5F60DB39 /* DriveCharacterEngine.swift */,
+			);
+			path = Drive;
+			sourceTree = "<group>";
+		};
+		DE682B157910B8C3C3D07354 /* GPS */ = {
+			isa = PBXGroup;
+			children = (
+				7D2D989657950251CD16955A /* KalmanFilter.swift */,
+				481912F2A288E61268B17358 /* SpeedInputModule.swift */,
+			);
+			path = GPS;
+			sourceTree = "<group>";
+		};
+		E90151FA5F0DBE17BAA1A852 /* BPM */ = {
+			isa = PBXGroup;
+			children = (
+				6D49CE72117156FD22CCA27F /* BpmEngine.swift */,
+			);
+			path = BPM;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F6DBE6302341C0530EB25B6B /* SURGE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6F636EAC538DD4F41B319F5B /* Build configuration list for PBXNativeTarget "SURGE" */;
+			buildPhases = (
+				C59F49EB48CC8FC492B07C2D /* Sources */,
+				3C4B4CB8639C903143196C58 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SURGE;
+			packageProductDependencies = (
+				8D542A42AEB7B54F37E115D0 /* Supabase */,
+				EDB72902D61B824E63699022 /* PostHog */,
+				9CD3D584FE3F34358C6A73E0 /* RevenueCat */,
+				18EF39C4D9B100C73D71C0AC /* Sentry */,
+			);
+			productName = SURGE;
+			productReference = 55FD0E0473262AE2FC0F9DCF /* SURGE.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		55B3A17B00097200EDD558AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F6DBE6302341C0530EB25B6B = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 5DC58A6B10DCBBAF23B89DEF /* Build configuration list for PBXProject "SURGE" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 74D6405BB2BF9DC8C6D50919;
+			packageReferences = (
+				78CAEB92F21051F02342891A /* XCRemoteSwiftPackageReference "posthog-ios" */,
+				FBBBC840681EF120C71C072C /* XCRemoteSwiftPackageReference "purchases-ios" */,
+				7F4D05A9BC8BF94C0A77C143 /* XCRemoteSwiftPackageReference "sentry-cocoa" */,
+				844ACC6D7CB7BFFBA31B94A2 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6DBE6302341C0530EB25B6B /* SURGE */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C59F49EB48CC8FC492B07C2D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA573A214AD20757E875EA58 /* ActiveSessionView.swift in Sources */,
+				E5583A915B1B1940E7EB19C1 /* AppDelegate.swift in Sources */,
+				859BC8B59E1FEA32F809D916 /* BpmEngine.swift in Sources */,
+				429468882541889B2CDADAA2 /* Config.swift in Sources */,
+				4233AF8396430D03618F5181 /* CrossfadeScheduler.swift in Sources */,
+				08A5E469BDBCEC71851FC343 /* DriveCharacterEngine.swift in Sources */,
+				603DAFC595911782E045BAE9 /* HomeView.swift in Sources */,
+				6A460D2C137DE41F2BECFADD /* HypemanEngine.swift in Sources */,
+				1517984DA62CAE2C0DC40750 /* HypemanToggle.swift in Sources */,
+				D717BBE705CB16E8FC36259E /* JamendoService.swift in Sources */,
+				11FDE459042852F32925857E /* KalmanFilter.swift in Sources */,
+				88989121B6E19CAE6623F45C /* OnboardingFlow.swift in Sources */,
+				57D3405FE7977B77C11CDE70 /* PersonaPrompts.swift in Sources */,
+				A8E964D4A4CF4D7A22468D31 /* PostHogService.swift in Sources */,
+				F68402CB1FC2682146AABA7D /* SURGEApp.swift in Sources */,
+				1A1DE5D4406759B7DBC294AC /* SessionCapabilities.swift in Sources */,
+				200CDB90F64E430A864948C8 /* SessionContext.swift in Sources */,
+				2D6D2F58BA8974525F941E18 /* SessionMachine.swift in Sources */,
+				0BDAEB61FEC451C8E271D15B /* SpeculativeGenerator.swift in Sources */,
+				E129B1979B85D247FE071CFF /* SpeedInputModule.swift in Sources */,
+				BBBC235BF03282F0C4D27DBB /* SupabaseService.swift in Sources */,
+				6AF5F47B308FF0E6945FD30B /* SurgeAudioEngine.swift in Sources */,
+				4BE486776E25E7C7C08AC335 /* SurgeCarPlayDelegate.swift in Sources */,
+				CABC3AB5F1840CEE0DBCF470 /* Track.swift in Sources */,
+				FECFA6486F5075D27ABB1A32 /* TrackQueueManager.swift in Sources */,
+				65DDFC4601F8732463284559 /* Types.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		036E9C78F241A3C94E503074 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		34AC8097727D8779EE735B36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		8AD0CDA686350531DC545C15 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SURGE/App/SURGE.entitlements;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = SURGE/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ai4e1.surge;
+				PRODUCT_NAME = SURGE;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		B1A1A642CC4FCAD4DE162726 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SURGE/App/SURGE.entitlements;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = SURGE/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ai4e1.surge;
+				PRODUCT_NAME = SURGE;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5DC58A6B10DCBBAF23B89DEF /* Build configuration list for PBXProject "SURGE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				036E9C78F241A3C94E503074 /* Debug */,
+				34AC8097727D8779EE735B36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6F636EAC538DD4F41B319F5B /* Build configuration list for PBXNativeTarget "SURGE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8AD0CDA686350531DC545C15 /* Debug */,
+				B1A1A642CC4FCAD4DE162726 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		78CAEB92F21051F02342891A /* XCRemoteSwiftPackageReference "posthog-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/PostHog/posthog-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.6.0;
+			};
+		};
+		7F4D05A9BC8BF94C0A77C143 /* XCRemoteSwiftPackageReference "sentry-cocoa" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/getsentry/sentry-cocoa";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.40.0;
+			};
+		};
+		844ACC6D7CB7BFFBA31B94A2 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.0;
+			};
+		};
+		FBBBC840681EF120C71C072C /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		18EF39C4D9B100C73D71C0AC /* Sentry */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7F4D05A9BC8BF94C0A77C143 /* XCRemoteSwiftPackageReference "sentry-cocoa" */;
+			productName = Sentry;
+		};
+		8D542A42AEB7B54F37E115D0 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 844ACC6D7CB7BFFBA31B94A2 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		9CD3D584FE3F34358C6A73E0 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FBBBC840681EF120C71C072C /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+		EDB72902D61B824E63699022 /* PostHog */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 78CAEB92F21051F02342891A /* XCRemoteSwiftPackageReference "posthog-ios" */;
+			productName = PostHog;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 55B3A17B00097200EDD558AA /* Project object */;
+}

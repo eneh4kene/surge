@@ -1,0 +1,9 @@
+// Copy to SURGE.xcconfig and fill in values from your Supabase project dashboard.
+// Add SURGE.xcconfig to the Xcode scheme's environment variables (Product → Scheme → Edit → Run → Arguments).
+// This file is safe to commit. SURGE.xcconfig is in .gitignore.
+
+SUPABASE_URL = https://your-project-ref.supabase.co
+SUPABASE_ANON_KEY = your-anon-key-here
+POSTHOG_API_KEY = your-posthog-api-key
+REVENUECAT_IOS_KEY = your-revenuecat-apple-key
+SENTRY_DSN = https://your-sentry-dsn@sentry.io/project-id

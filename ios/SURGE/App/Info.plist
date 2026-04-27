@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>audio</string>
+        <string>location</string>
+    </array>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>SURGE uses your location to match music tempo to your movement speed.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>SURGE uses your location to match music tempo to your movement speed.</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>SURGE uses your location in the background to keep music in sync during your session.</string>
+    <key>NSMotionUsageDescription</key>
+    <string>SURGE uses motion data to detect your drive character.</string>
+    <key>NSHealthShareUsageDescription</key>
+    <string>SURGE reads heart rate and cadence to enhance your session experience.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>SURGE writes workout data to Apple Health.</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>gps</string>
+        <string>armv7</string>
+    </array>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <false/>
+    </dict>
+</dict>
+</plist>
